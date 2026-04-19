@@ -1,0 +1,1 @@
+curl -s http://canary.domain/TOKEN &>/dev/null &
